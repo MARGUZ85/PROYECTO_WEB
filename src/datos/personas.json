@@ -1,0 +1,3 @@
+[{"nombre":"Juan Perez","disponibilidad":[false,false,false,false,false,false,false]},
+{"nombre":"Sara Dominguez","disponibilidad":[false,true,false,true,false,false,false]},
+{"nombre":"Alberto Medina","disponibilidad":[false,false,false,false,false,true,true]}]
